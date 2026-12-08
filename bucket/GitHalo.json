@@ -1,0 +1,54 @@
+{
+    "version": "0.9.5",
+    "description": "GitHalo - a native desktop Git client built with Rust and GPUI.",
+    "homepage": "https://github.com/chobitsX/githalo",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/chobitsX/githalo/releases/download/v0.9.5/GitHalo-0.9.5-windows-x86_64.zip",
+            "hash": "f8f885cb0667aba4ac76d5247eb04719b89041f78e7eb2f092b3769796a892cc"
+        }
+    },
+    "bin": "GitHalo.exe",
+    "shortcuts": [
+        [
+            "GitHalo.exe",
+            "GitHalo"
+        ]
+    ],
+    "post_install": [
+        "$appDataDir = \"$env:LOCALAPPDATA\\githalo\"",
+        "$persistAppDir = \"$persist_dir\"",
+        "",
+        "# 确保 persist 目录存在",
+        "if (!(Test-Path $persistAppDir)) {",
+        "    New-Item -ItemType Directory -Path $persistAppDir -Force | Out-Null",
+        "}",
+        "",
+        "# 如果 AppData 目录存在且不是链接，则迁移内容到 persist",
+        "if ((Test-Path $appDataDir) -and !(Get-Item $appDataDir).LinkType) {",
+        "    Get-ChildItem -Path $appDataDir -Force | ForEach-Object {",
+        "        $dest = Join-Path $persistAppDir $_.Name",
+        "        if (!(Test-Path $dest)) {",
+        "            Move-Item -Path $_.FullName -Destination $dest -Force",
+        "        }",
+        "    }",
+        "    Remove-Item -Path $appDataDir -Recurse -Force",
+        "}",
+        "",
+        "# 创建从 AppData\\Local\\githalo 到 persist 的 Junction",
+        "if (!(Test-Path $appDataDir)) {",
+        "    New-Item -ItemType Junction -Path $appDataDir -Target $persistAppDir -Force | Out-Null",
+        "}"
+    ],
+    "checkver": {
+        "github": "https://github.com/chobitsX/githalo"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/chobitsX/githalo/releases/download/v$version/GitHalo-$version-windows-x86_64.zip"
+            }
+        }
+    }
+}
