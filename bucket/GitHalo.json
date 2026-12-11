@@ -1,12 +1,12 @@
 {
-    "version": "0.9.13",
+    "version": "0.9.14",
     "description": "GitHalo - a native desktop Git client built with Rust and GPUI.",
     "homepage": "https://github.com/chobitsX/githalo",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/chobitsX/githalo/releases/download/v0.9.13/GitHalo-0.9.13-windows-x86_64.zip",
-            "hash": "ffd81bc24d1b9d780fed55b4702da6333de01feb18016aa63d3793fdf41b566a"
+            "url": "https://github.com/chobitsX/githalo/releases/download/v0.9.14/GitHalo-0.9.14-windows-x86_64.zip",
+            "hash": "183582e8aa07e137d608f9f536b9317e299895a84f4f18127aeddb1d711e4aeb"
         }
     },
     "bin": "GitHalo.exe",
