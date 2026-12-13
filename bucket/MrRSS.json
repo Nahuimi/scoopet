@@ -1,12 +1,12 @@
 {
-    "version": "1.4.2",
+    "version": "1.4.3",
     "description": "MrRSS Portable Edition - A modern, cross-platform desktop RSS reader (portable version)",
     "homepage": "https://github.com/WCY-dt/MrRSS",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WCY-dt/MrRSS/releases/download/v1.4.2/MrRSS-1.4.2-windows-amd64-portable.zip",
-            "hash": "ec84d30b2efaa240fc163f5325244abcb2b628e6a1ec50cdf6ce9a6f13c5d517",
+            "url": "https://github.com/WCY-dt/MrRSS/releases/download/v1.4.3/MrRSS-1.4.3-windows-amd64-portable.zip",
+            "hash": "795be233d5839fb5ab7bb2f67d5bb01887a5f7ad995fff51b95c47189b191bcc",
             "bin": "MrRSS.exe",
             "shortcuts": [
                 [
