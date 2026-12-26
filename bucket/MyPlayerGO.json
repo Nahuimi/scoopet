@@ -1,0 +1,26 @@
+{
+    "version": "0.2.1",
+    "description": "Desktop media player & poster-wall library built on mpv, with Dolby Vision FEL, Blu-ray menus, and HDR tone mapping.",
+    "homepage": "https://myplayergo.whitebr1ck.com",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v$version/MyPlayerGO-$version-windows-x64-portable.zip",
+            "hash": "cd0fbe313a32c93a931a930f0729d8a7e4caf42046b3d6c7adcf2e0a1634b951"
+        }
+    },
+    "shortcuts": [
+        ["MyPlayerGO.exe", "MyPlayerGO.exe"]
+    ],
+    "persist": "data",
+    "checkver": {
+        "github": "https://github.com/WhiteBr1ck/MyPlayerGO"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v$version/MyPlayerGO-$version-windows-x64-portable.zip"
+            }
+        }
+    }
+}
