@@ -11,7 +11,7 @@
         }
     },
     "shortcuts": [
-        ["MyPlayerGO", "MyPlayerGO.exe"]
+        ["MyPlayerGO.exe", "MyPlayerGO"]
     ],
     "persist": "data",
     "checkver": {
