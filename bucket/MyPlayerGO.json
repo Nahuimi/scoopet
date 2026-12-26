@@ -5,7 +5,7 @@
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v$version/MyPlayerGO-$version-windows-x64-portable.zip",
+            "url": "https://github.com/WhiteBr1ck/MyPlayerGO/releases/download/v0.2.1/MyPlayerGO-0.2.1-windows-x64-portable.zip",
             "hash": "cd0fbe313a32c93a931a930f0729d8a7e4caf42046b3d6c7adcf2e0a1634b951"
         }
     },
