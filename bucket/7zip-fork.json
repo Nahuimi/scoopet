@@ -1,6 +1,6 @@
 {
     "##": "Scoop manifest for the Nahuimi/7zip fork build. This manifest ships the NSIS-script-decompile-enabled ('nsis') flavor, whose 7z.exe can list and extract '[NSIS].nsi' from NSIS installers. Release assets are produced by .github/workflows/release-windows.yml and published as a GitHub pre-release; for the standard flavor instead, remove the '-nsis' infix from the installer asset names in 'architecture' and 'autoupdate'. The context menu entries also require 'scripts/7-zip/install-context.reg' and 'scripts/7-zip/uninstall-context.reg' in the bucket. Extraction uses the official 7zr.exe downloaded at install time, so Scoop does not add its '7zip' helper app as a dependency.",
-    "version": "26.06",
+    "version": "26.07",
     "description": "7-Zip fork build with password book, smart extract and NSIS script decompilation: a multi-format file archiver with high compression ratios.",
     "homepage": "https://github.com/Nahuimi/7zip",
     "license": {
@@ -20,8 +20,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Nahuimi/7zip/releases/download/v26.06/7zip-v26.06-nsis-windows-x64-installer.exe",
-            "hash": "75ddb7deac55dbabde9257828d087659ae4144ba0a22b62514820d97e4f78bd4",
+            "url": "https://github.com/Nahuimi/7zip/releases/download/v26.07/7zip-v26.07-nsis-windows-x64-installer.exe",
+            "hash": "a8e25cfc6ba110d71e1e33c56765e622cbdec69d1a149899ae87a55803f40c7f",
             "pre_install": [
                 "$7zr = Join-Path $env:TMP '7zr.exe'",
                 "Invoke-WebRequest -Uri \"https://github.com/ip7z/7zip/releases/download/$version/7zr.exe\" -OutFile $7zr",
@@ -31,8 +31,8 @@
             ]
         },
         "32bit": {
-            "url": "https://github.com/Nahuimi/7zip/releases/download/v26.06/7zip-v26.06-nsis-windows-x86-installer.exe",
-            "hash": "4747bb02b70e389984b89a9b13f07586834c831ba9ddaad2449d15fb75a997df",
+            "url": "https://github.com/Nahuimi/7zip/releases/download/v26.07/7zip-v26.07-nsis-windows-x86-installer.exe",
+            "hash": "e8766c9f31cec542587e15b6f4c988711734b398a5f4f25b69aab43c28d0ea97",
             "pre_install": [
                 "$7zr = Join-Path $env:TMP '7zr.exe'",
                 "Invoke-WebRequest -Uri \"https://github.com/ip7z/7zip/releases/download/$version/7zr.exe\" -OutFile $7zr",
